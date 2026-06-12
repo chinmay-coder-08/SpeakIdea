@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.gesture-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.gesture-card{
+    text-align:center;
+    padding:15px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    background:white;
+}
+
+.gesture-card img{
+    width:100%;
+    max-width:150px;
+}
+
+.gestures_list{
+    font-family: "Roboto", sans-serif;
+}
+.gestures_list_image{
+    border-radius: 5px;
+}

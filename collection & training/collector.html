@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeakIdea | Dataset Collector</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/recognition.css">
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+
+    <style>
+        body {
+            background: #f8fafc;
+            font-family: Inter, sans-serif;
+        }
+
+        .camera-card {
+            width: 800px;
+            max-width: 100%;
+            margin: 0 auto;
+            background: #000;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .output_canvas {
+            width: 800px;
+            height: 600px;
+
+            max-width: 100%;
+            display: block;
+        }
+
+        .input_video {
+            display: none;
+        }
+
+        .stats-card {
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .sample-counter {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #0d6efd;
+        }
+
+        .page-title {
+            font-weight: 700;
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+
+    <div class="container py-5">
+
+        <div class="text-center mb-4">
+            <h1 class="page-title">
+                SpeakIdea Dataset Collector
+            </h1>
+
+            <p class="text-muted">
+                Collect 250 samples for each gesture (A-Z, 0-9)
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-8">
+
+                <div class="camera-card">
+
+                    <video class="input_video"></video>
+
+                    <canvas class="output_canvas"></canvas>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <div class="stats-card">
+
+                    <h4 class="mb-3">
+                        Collection Controls
+                    </h4>
+
+                    <label class="form-label">
+                        Select Gesture
+                    </label>
+
+                    <select id="gestureSelect" class="form-select mb-3">
+                    </select>
+
+                    <div class="d-grid gap-2">
+
+                        <button id="startBtn" class="btn btn-success">
+
+                            Start Collection
+
+                        </button>
+
+                        <button id="stopBtn" class="btn btn-warning">
+
+                            Stop Collection
+
+                        </button>
+
+                        <button id="downloadBtn" class="btn btn-primary">
+
+                            Download CSV
+
+                        </button>
+
+                    </div>
+
+                    <hr>
+
+                    <h6 class="text-muted">
+                        Samples Collected
+                    </h6>
+
+                    <div class="sample-counter">
+
+                        <span id="sampleCount">0</span>
+
+                    </div>
+
+                    <div class="text-muted">
+                        / 250
+                    </div>
+
+                    <hr>
+
+                    <div class="alert alert-info mb-0">
+
+                        Hold the selected gesture in different positions and angles while collecting.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <script src="./collector.js"></script>
+</body>
+</html>

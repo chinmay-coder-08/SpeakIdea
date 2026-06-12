@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+/* ==========================
+   GLOBAL
+========================== */
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+.navbar {
+    background: transparent;
+}
+
+.nav-link {
+    font-weight: 500;
+    margin-left: 10px;
+}
+
+.logo {
+    height: 70px;
+}
+
+.navbar {
+    padding-top: 15px;
+}
+
+.navbar-nav {
+    font-size: x-large;
+}
+
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero-section {
+    background: linear-gradient(90deg, #0DD2FB 0%, #50C1FA 51%, #51EFFD 92%, #51EFFD 100%);
+    color: white;
+    overflow: hidden;
+}
+
+.hero-section-text {
+    color: rgb(5, 21, 113);
+}
+
+.speakidea-text {
+    font-family: "Dancing script", cursive;
+}
+
+.min-vh-75 {
+    min-height: 75vh;
+}
+
+.hero-section .lead {
+    font-size: 1.2rem;
+    max-width: 550px;
+}
+
+.hero-section .btn-primary {
+    background: white;
+    color: #2563eb;
+    border: none;
+    font-weight: 600;
+}
+
+.hero-section .btn-primary:hover {
+    transform: translateY(-2px);
+}
+
+.hero-section .btn-outline-light:hover {
+    color: #2563eb;
+}
+
+
+/* ==========================
+   PREVIEW CARD
+========================== */
+
+.preview-card {
+    border-radius: 24px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.preview-card:hover {
+    transform: translateY(-5px);
+}
+
+.fake-camera {
+
+    height: 280px;
+
+    border-radius: 18px;
+
+    background: linear-gradient(135deg,
+            #0f172a,
+            #1e293b);
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: white;
+
+    position: relative;
+}
+
+.camera-label {
+
+    position: absolute;
+
+    top: 15px;
+
+    left: 15px;
+
+    font-size: 14px;
+
+    opacity: 0.8;
+}
+
+.camera-letter {
+
+    width: 120px;
+    height: 120px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    color: #2563eb;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.prediction-box {
+    text-align: center;
+}
+
+/* ==========================
+   FEATURES
+========================== */
+
+.features-section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.feature-card {
+
+    border-radius: 20px;
+
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 15px 30px rgba(0,
+            0,
+            0,
+            0.12);
+}
+
+/* ==========================
+   HOW IT WORKS
+========================== */
+
+.how-section {
+    background: white;
+}
+
+.how-section h1 {
+    font-size: 3rem;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer {
+    background: #0f172a;
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+footer .text-muted {
+    color: #94a3b8 !important;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 991px) {
+
+    .hero-section {
+        text-align: center;
+    }
+
+    .two_buttons {
+        justify-content: center;
+    }
+
+    .preview-card {
+        margin-top: 40px;
+    }
+
+    .hero-section .lead {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero_text {
+        margin-top: 2rem;
+    }
+}
+
+
+.wave {
+    line-height: 0;
+    margin-bottom: -1px;
+}
+
+.wave svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
